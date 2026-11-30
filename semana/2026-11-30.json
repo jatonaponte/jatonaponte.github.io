@@ -1,0 +1,126 @@
+{
+  "semana": {
+    "inicio": "2026-11-23",
+    "fim": "2026-11-29",
+    "rotulo": "23 a 29/11"
+  },
+  "sentidos": {
+    "Rio": {
+      "media_min": 13,
+      "dias": [
+        {
+          "data": "2026-11-23",
+          "rotulo": "seg",
+          "media_min": 18.2
+        },
+        {
+          "data": "2026-11-24",
+          "rotulo": "ter",
+          "media_min": 17.3
+        },
+        {
+          "data": "2026-11-25",
+          "rotulo": "qua",
+          "media_min": 11.4
+        },
+        {
+          "data": "2026-11-26",
+          "rotulo": "qui",
+          "media_min": 12.6
+        },
+        {
+          "data": "2026-11-27",
+          "rotulo": "sex",
+          "media_min": 10.9
+        },
+        {
+          "data": "2026-11-28",
+          "rotulo": "sáb",
+          "media_min": 10.2
+        },
+        {
+          "data": "2026-11-29",
+          "rotulo": "dom",
+          "media_min": 10.5
+        }
+      ],
+      "dia_mais_pesado": {
+        "data": "2026-11-23",
+        "rotulo": "seg",
+        "media_min": 18.2
+      },
+      "pior_momento": {
+        "data": "2026-11-24",
+        "rotulo": "ter",
+        "hora": "07:18",
+        "minutos": 47.3,
+        "status": "vermelho"
+      },
+      "melhor_dia": {
+        "data": "2026-11-28",
+        "rotulo": "sáb",
+        "media_min": 10.2
+      }
+    },
+    "Niterói": {
+      "media_min": 18.1,
+      "dias": [
+        {
+          "data": "2026-11-23",
+          "rotulo": "seg",
+          "media_min": 16
+        },
+        {
+          "data": "2026-11-24",
+          "rotulo": "ter",
+          "media_min": 19.8
+        },
+        {
+          "data": "2026-11-25",
+          "rotulo": "qua",
+          "media_min": 19.2
+        },
+        {
+          "data": "2026-11-26",
+          "rotulo": "qui",
+          "media_min": 16.8
+        },
+        {
+          "data": "2026-11-27",
+          "rotulo": "sex",
+          "media_min": 27.9
+        },
+        {
+          "data": "2026-11-28",
+          "rotulo": "sáb",
+          "media_min": 15.2
+        },
+        {
+          "data": "2026-11-29",
+          "rotulo": "dom",
+          "media_min": 11.7
+        }
+      ],
+      "dia_mais_pesado": {
+        "data": "2026-11-27",
+        "rotulo": "sex",
+        "media_min": 27.9
+      },
+      "pior_momento": {
+        "data": "2026-11-24",
+        "rotulo": "ter",
+        "hora": "18:18",
+        "minutos": 50,
+        "status": "vermelho"
+      },
+      "melhor_dia": {
+        "data": "2026-11-29",
+        "rotulo": "dom",
+        "media_min": 11.7
+      }
+    }
+  },
+  "dias_com_chuva": 6,
+  "rajada_max_kmh": 56.2,
+  "leituras": 1344
+}
