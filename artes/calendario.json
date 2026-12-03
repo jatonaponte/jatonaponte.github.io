@@ -101,13 +101,11 @@
   "data": "2026-12-05",
   "hora": "12:30",
   "tipo": "historia",
-  "formato": "feed",
-  "pauta": "História 3/13 · fato #3",
+  "formato": "carrossel",
+  "pauta": "História 3/13 · Grupo de trabalho (1963)",
   "slug": "hist03",
   "altura": 1350,
-  "arquivos": [
-   "2026-12-05-hist03"
-  ]
+  "arquivos": ["2026-12-05-hist03-1", "2026-12-05-hist03-2", "2026-12-05-hist03-3", "2026-12-05-hist03-4", "2026-12-05-hist03-5"]
  },
  {
   "data": "2026-12-08",
