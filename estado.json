@@ -1,1 +1,1 @@
-{"estado": "ok", "desde": "2026-12-17T04:19-03:00", "motivo": "coleta de 0 min atrás"}
+{"estado": "falha", "desde": "2026-12-17T16:48-03:00", "motivo": "sem resposta (URLError)"}
