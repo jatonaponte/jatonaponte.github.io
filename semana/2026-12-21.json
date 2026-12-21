@@ -1,0 +1,126 @@
+{
+  "semana": {
+    "inicio": "2026-12-14",
+    "fim": "2026-12-20",
+    "rotulo": "14 a 20/12"
+  },
+  "sentidos": {
+    "Rio": {
+      "media_min": 13.2,
+      "dias": [
+        {
+          "data": "2026-12-14",
+          "rotulo": "seg",
+          "media_min": 12
+        },
+        {
+          "data": "2026-12-15",
+          "rotulo": "ter",
+          "media_min": 14.8
+        },
+        {
+          "data": "2026-12-16",
+          "rotulo": "qua",
+          "media_min": 16.2
+        },
+        {
+          "data": "2026-12-17",
+          "rotulo": "qui",
+          "media_min": 14.9
+        },
+        {
+          "data": "2026-12-18",
+          "rotulo": "sex",
+          "media_min": 12.6
+        },
+        {
+          "data": "2026-12-19",
+          "rotulo": "sáb",
+          "media_min": 10.5
+        },
+        {
+          "data": "2026-12-20",
+          "rotulo": "dom",
+          "media_min": 11.4
+        }
+      ],
+      "dia_mais_pesado": {
+        "data": "2026-12-16",
+        "rotulo": "qua",
+        "media_min": 16.2
+      },
+      "pior_momento": {
+        "data": "2026-12-18",
+        "rotulo": "sex",
+        "hora": "23:48",
+        "minutos": 50.8,
+        "status": "vermelho"
+      },
+      "melhor_dia": {
+        "data": "2026-12-19",
+        "rotulo": "sáb",
+        "media_min": 10.5
+      }
+    },
+    "Niterói": {
+      "media_min": 18.7,
+      "dias": [
+        {
+          "data": "2026-12-14",
+          "rotulo": "seg",
+          "media_min": 17.4
+        },
+        {
+          "data": "2026-12-15",
+          "rotulo": "ter",
+          "media_min": 16
+        },
+        {
+          "data": "2026-12-16",
+          "rotulo": "qua",
+          "media_min": 26.4
+        },
+        {
+          "data": "2026-12-17",
+          "rotulo": "qui",
+          "media_min": 19.2
+        },
+        {
+          "data": "2026-12-18",
+          "rotulo": "sex",
+          "media_min": 19.3
+        },
+        {
+          "data": "2026-12-19",
+          "rotulo": "sáb",
+          "media_min": 13.8
+        },
+        {
+          "data": "2026-12-20",
+          "rotulo": "dom",
+          "media_min": 18.5
+        }
+      ],
+      "dia_mais_pesado": {
+        "data": "2026-12-16",
+        "rotulo": "qua",
+        "media_min": 26.4
+      },
+      "pior_momento": {
+        "data": "2026-12-20",
+        "rotulo": "dom",
+        "hora": "10:03",
+        "minutos": 74.6,
+        "status": "vermelho"
+      },
+      "melhor_dia": {
+        "data": "2026-12-19",
+        "rotulo": "sáb",
+        "media_min": 13.8
+      }
+    }
+  },
+  "dias_com_chuva": 6,
+  "rajada_max_kmh": 45.4,
+  "leituras": 1344
+}
